@@ -1,0 +1,44 @@
+/Users/troyvanmaanen/project/skills/
+│
+├── README.md (Framework overview and usage guide)
+│
+├── skill-0/ (SEO Business Readiness Audit)
+│   ├── SKILL.md (Main implementation guide)
+│   ├── scripts/ (Empty - for future automation)
+│   ├── assets/ (Empty - for images/templates)
+│   └── references/
+│       ├── README.md
+│       ├── SKILL_0_Quick_Reference_Card.md
+│       └── SKILL_0_Usage_Instructions.md
+│
+├── skill-1/ (Entity Foundation Builder)
+│   ├── SKILL.md (Main implementation guide)
+│   ├── scripts/ (Empty - for future automation)
+│   ├── assets/ (Empty - for images/templates)
+│   └── references/
+│       └── SKILL_1_Phase3_Enhancements_Summary.md
+│
+├── skill-2/ (Geo-Vertical Authority Mapper)
+│   ├── SKILL.md (Main implementation guide)
+│   ├── scripts/ (Empty - for future automation)
+│   ├── assets/ (Empty - for images/templates)
+│   └── references/
+│       ├── FRAMEWORK_STATUS.md
+│       └── SKILL_2_Quick_Reference_Checklist.md
+│
+└── skill-3/ (Content Factory Engine)
+    ├── SKILL.md (Main implementation guide - Combined all 3 parts)
+    ├── scripts/ (Empty - for future automation)
+    ├── assets/ (Empty - for images/templates)
+    └── references/
+        ├── SKILL_3_Part1_Topic_Wheel.md
+        ├── SKILL_3_Part2_3x3_Grid.md
+        ├── SKILL_3_Part3_Repurposing_DollarADay.md
+        └── SKILL_3_Quick_Reference_Checklist.md
+
+TOTAL STRUCTURE:
+- 4 skill directories
+- 4 main SKILL.md files
+- 12 subdirectories (scripts, references, assets for each)
+- 11 reference documents
+- 1 framework README
